@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AddTaskWithoutTitle</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>89f57658-5ba1-40e5-9e0a-347ab6ae2dcb</testCaseGuid>
+</TestCaseEntity>

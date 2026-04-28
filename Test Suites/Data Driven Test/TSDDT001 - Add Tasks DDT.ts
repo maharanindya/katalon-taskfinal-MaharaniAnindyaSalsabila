@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description>add tasks dengan data driven test</description>
+   <name>TSDDT001 - Add Tasks DDT</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>30c4f86a-0944-4c7a-972d-793cb099c370</testSuiteGuid>
+   <testCaseLink>
+      <guid>878902dc-bdeb-416d-8f8a-935526029b48</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Scenarios/AddNewTask</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>49de07bf-bea9-465e-aee7-f252c203c9ad</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Test Data/TasksMay</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>49de07bf-bea9-465e-aee7-f252c203c9ad</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>taskTitle</value>
+         <variableId>ee13b079-6196-4346-9aae-59c73f76aef0</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>49de07bf-bea9-465e-aee7-f252c203c9ad</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>task</value>
+         <variableId>1c172713-5cd2-4ba2-8eef-3ce58688255b</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>49de07bf-bea9-465e-aee7-f252c203c9ad</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>date</value>
+         <variableId>fba8292e-e5d3-4140-9aba-f003090e3f19</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>49de07bf-bea9-465e-aee7-f252c203c9ad</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>timeHours</value>
+         <variableId>ec685b3a-8f99-4435-a101-afdba1390f8f</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>49de07bf-bea9-465e-aee7-f252c203c9ad</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>timeMinutes</value>
+         <variableId>43b8bbf3-1bd2-479a-a305-a6b0009b4908</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>49de07bf-bea9-465e-aee7-f252c203c9ad</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>ampm</value>
+         <variableId>e4ee6299-0fd2-4933-b1c5-2b8f5c54eaff</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>49de07bf-bea9-465e-aee7-f252c203c9ad</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>category</value>
+         <variableId>7a3d315b-cbb8-4e6f-9d0c-79e9843314e6</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

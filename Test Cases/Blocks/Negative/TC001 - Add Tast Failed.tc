@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>tidak memasukkan judul task</description>
+   <name>TC001 - Add Tast Failed</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b9d59497-209e-4b10-ad36-daa4d3432a58</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ee13b079-6196-4346-9aae-59c73f76aef0</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1c172713-5cd2-4ba2-8eef-3ce58688255b</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7a3d315b-cbb8-4e6f-9d0c-79e9843314e6</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>ee13b079-6196-4346-9aae-59c73f76aef0</id>
+      <masked>false</masked>
+      <name>taskTitle</name>
+   </variable>
+   <variable>
+      <defaultValue>'memasak sapo tahu'</defaultValue>
+      <description></description>
+      <id>1c172713-5cd2-4ba2-8eef-3ce58688255b</id>
+      <masked>false</masked>
+      <name>task</name>
+   </variable>
+   <variable>
+      <defaultValue>'Personal'</defaultValue>
+      <description></description>
+      <id>7a3d315b-cbb8-4e6f-9d0c-79e9843314e6</id>
+      <masked>false</masked>
+      <name>category</name>
+   </variable>
+</TestCaseEntity>
